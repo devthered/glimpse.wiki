@@ -14,4 +14,4 @@ Motion analysis applications attempt to determine the velocity of objects moving
 ###Scene Reconstruction
 Scene reconstruction applications attempt to produce a 3D map of a scene based on multiple images of that scene. By analyzing the disparity between the locations of different points in images taken of the same scene from different angles, the z-distance, or distance from the camera, of points in a scene can be estimated. These data are used to construct the scene in 3D.
 
-For further reading, please checkout the [Wikipedia page](https://en.wikipedia.org/wiki/Computer_vision) on the subject.
+For further reading, please read the [Wikipedia page](https://en.wikipedia.org/wiki/Computer_vision) on the subject.
