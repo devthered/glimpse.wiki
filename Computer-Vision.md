@@ -1,4 +1,4 @@
-**Computer vision** is a field focused on methods of analyzing and understanding images and video, with the intent of producing symbolic information about the content of those images. Computer vision is closely related to image processing, building upon basic image processing algorithms to extract more detailed information in a more useful format from images. The study of computer vision generally focuses on a few common applications, detailed below, though it is a rapidly expanding field.
+**Computer vision** is a field focused on methods of analyzing and understanding images and video, with the intent of producing symbolic information about the content of those images. Computer vision is closely related to [[image processing]], building upon basic image processing algorithms to extract more detailed information in a more useful format from images. The study of computer vision generally focuses on a few common applications, detailed below, though it is a rapidly expanding field.
 
 ##Common Applications
 ###Recognition
