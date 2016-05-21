@@ -1,0 +1,1 @@
+**Image smoothing** is the opposite of [[image sharpening]], taking an image and blurring it. This is generally accomplished by convolving an image with a 2D low-pass filter, often a gaussian filter.
